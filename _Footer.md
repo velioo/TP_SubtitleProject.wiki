@@ -1,1 +1,1 @@
-LOL
+Trademark of velioo-teodor Company! ALL RIGHTS ... OPEN SOURSE!
