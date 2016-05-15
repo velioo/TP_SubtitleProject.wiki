@@ -8,9 +8,10 @@ Features:
 
 Use the time format (Second, Millisecond) to guarantee the most accuracy.
 Supports all encoding that installed Windows® version may support.
-Auto detect encoding feature. Synchronize subtitle timings.
+Auto detect encoding feature.
+Synchronize subtitle timings.
 Use VLC libraries to play any media kind (Audio and Video) available.
 Editable user-interface layout with save and load.
 Multilingual interface.
 
-https://www.youtube.com/watch?v=vCnm8S_aRvM&feature=youtu.be
+https://www.youtube.com/watch?v=RR2E-5VVPkU&feature=youtu.be
