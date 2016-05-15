@@ -12,3 +12,5 @@ Auto detect encoding feature. Synchronize subtitle timings.
 Use VLC libraries to play any media kind (Audio and Video) available.
 Editable user-interface layout with save and load.
 Multilingual interface.
+
+https://www.youtube.com/watch?v=vCnm8S_aRvM&feature=youtu.be
