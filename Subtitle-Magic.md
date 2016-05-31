@@ -14,4 +14,4 @@ Use VLC libraries to play any media kind (Audio and Video) available.
 Editable user-interface layout with save and load.
 Multilingual interface.
 
-https://www.youtube.com/watch?v=GghBwhN93zI
+https://www.youtube.com/watch?v=wCMv6AS--M0
